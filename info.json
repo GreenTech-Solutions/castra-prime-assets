@@ -2,9 +2,9 @@
   "name": "castra-prime-assets",
   "version": "1.1.0",
   "title": "Castra Prime Assets",
-  "author": "erronius",
+  "author": "Deadpoolweid",
   "factorio_version": "2.1",
   "space_travel_required": true,
   "dependencies": ["base >= 2.0.30", "space-age", "! castra"],
-  "description": "Asset fork of Castra, originally by Bartz24."
+  "description": "Graphics for Castra Prime. It installs together with Castra Prime, so you do not need to add it by hand."
 }

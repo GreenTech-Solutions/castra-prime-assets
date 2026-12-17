@@ -1,11 +1,39 @@
-## Castra Prime Assets
+> Players: the description, downloads and discussion are on the [mod portal page](https://mods.factorio.com/mod/castra-prime-assets).
 
-This mod is purely a split of the graphical/sound assets from the Castra mod to support the new version, "Castra Prime". **None of these assets were created by me.**
+# Castra Prime Assets
 
-Original mod: https://github.com/Bartz24/castra
-https://mods.factorio.com/mod/castra
+Source of the `castra-prime-assets` mod for Factorio 2.1 and Space Age. It holds the graphics of [Castra Prime](https://github.com/GreenTech-Solutions/castra-prime) and has no prototypes or scripts. Castra Prime requires it and loads every file by path (`__castra-prime-assets__/graphics/...`).
 
-All assets created by original mod author [**Bartz24**](https://mods.factorio.com/user/Bartz24), except:
-- Atom forge and fusion reactor assets by [Hurricane](https://mods.factorio.com/user/Hurricane046), some modifications by Bartz24
-- Google Material Design used for enemy research shortcut icon - Apache License ver 2.0
-- Gencris for higher definition technology icons and higher quality item icons
+## Origin
+
+erronius split these graphics out of [Bartz24/castra](https://github.com/Bartz24/castra) for Castra Prime. The history up to `36899f2` (tag `v1.1.0`) comes from [pauldennis2/castra-prime-assets](https://github.com/pauldennis2/castra-prime-assets). The files match release 1.1.0 on the portal.
+
+## Layout
+
+| Path | What |
+| --- | --- |
+| `graphics/entity/` | Military belts, splitter and underground belt, wall, combat roboport, jammer radar, hydrogen sulfide vent, millerite and gunpowder sprites with their remnants. The `.lua` files next to some sprites hold their size and shift for `util.sprite_load` |
+| `graphics/atom-forge/`, `graphics/fusion-reactor/` | Machine sprites by Hurricane |
+| `graphics/equipment/` | Energy shield MK3 sprite |
+| `graphics/icons/` | Item, fluid, technology, shortcut and starmap icons |
+| `graphics/technology/` | Technology icons |
+| `graphics/terrain/` | Terrain texture |
+| `tools/portal/` | Mod portal page (`description.md`) and the script that publishes it |
+
+Do not rename or move a file without changing Castra Prime in the same release: Castra Prime fails to load when a path is missing.
+
+## Releases and the portal page
+
+There is no release workflow yet. Release 1.1.0 was uploaded by hand. `tools/portal/details.sh` sets the portal page from `info.json` and `tools/portal/description.md`. Run it with `gh workflow run portal.yml`, which needs the `FACTORIO_TOKEN` repository secret, or locally with `--dry-run` to print the fields.
+
+## License
+
+[GPLv3](./LICENSE), the license of the original Castra. The enemy research shortcut icon comes from Google Material Design under the Apache License 2.0.
+
+## Credits
+
+- [Bartz24](https://github.com/Bartz24), the author of the original Castra and most of the graphics
+- [Hurricane](https://mods.factorio.com/user/Hurricane046) for the atom forge and fusion reactor, with changes by Bartz24
+- [Gencris](https://mods.factorio.com/user/Gencris) for the higher resolution technology and item icons
+- Google Material Design for the enemy research shortcut icon
+- erronius ([pauldennis2](https://github.com/pauldennis2)), who split the assets out for Castra Prime
