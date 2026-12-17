@@ -1,0 +1,5 @@
+# files that should not get included in a release zip
+.github export-ignore
+.gitattributes export-ignore
+# portal tooling, not part of the mod
+tools export-ignore
