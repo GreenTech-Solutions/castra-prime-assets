@@ -18,13 +18,16 @@ erronius split these graphics out of [Bartz24/castra](https://github.com/Bartz24
 | `graphics/icons/` | Item, fluid, technology, shortcut and starmap icons |
 | `graphics/technology/` | Technology icons |
 | `graphics/terrain/` | Terrain texture |
+| `thumbnail.png` | Mod thumbnail: the starmap planet icon with an Assets label |
 | `tools/portal/` | Mod portal page (`description.md`) and the script that publishes it |
 
 Do not rename or move a file without changing Castra Prime in the same release: Castra Prime fails to load when a path is missing.
 
-## Releases and the portal page
+## Checks and releases
 
-There is no release workflow yet. Release 1.1.0 was uploaded by hand. `tools/portal/details.sh` sets the portal page from `info.json` and `tools/portal/description.md`. Run it with `gh workflow run portal.yml`, which needs the `FACTORIO_TOKEN` repository secret, or locally with `--dry-run` to print the fields.
+Checks and releases run through [factorio-mod-tools](https://github.com/GreenTech-Solutions/factorio-mod-tools) (`.github/workflows/release.yml`). Run `factorio-mod-check` locally before a pull request. A pull request with a release-triggering commit needs a `changes/<name>.<type>` fragment or the `no-notes` label (details in the factorio-mod-tools README). The release workflow writes the version and `changelog.txt`, so do not edit them by hand. There is no load job: the mod holds only graphics.
+
+`tools/portal/details.sh` sets the portal page from `info.json` and `tools/portal/description.md`. Run it with `gh workflow run portal.yml`, or locally with `--dry-run` to print the fields.
 
 ## License
 
