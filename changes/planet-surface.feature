@@ -1,1 +1,1 @@
-Added the Castra surface seen from space platforms
+Added the Castra surface and dust clouds seen from space platforms
