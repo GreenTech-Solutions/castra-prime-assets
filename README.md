@@ -16,6 +16,7 @@ erronius split these graphics out of [Bartz24/castra](https://github.com/Bartz24
 | `graphics/atom-forge/`, `graphics/fusion-reactor/` | Machine sprites by Hurricane |
 | `graphics/equipment/` | Energy shield MK3 sprite |
 | `graphics/icons/` | Item, fluid, technology, shortcut and starmap icons |
+| `graphics/planet/` | Castra's surface and clouds, drawn under space platforms. Made by `tools/planet-map/generate.py` |
 | `graphics/technology/` | Technology icons |
 | `graphics/terrain/` | Terrain texture |
 | `thumbnail.png` | Mod thumbnail: the starmap planet icon with an Assets label |
